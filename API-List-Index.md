@@ -1,18 +1,18 @@
-Index of API List
+## Index of API List
 
 | Method | Endpoint | Name | 
 | --- | --- | --- |
-| POST | /register | Register |
-| POST | /login | Login |
-| PUT | /users/:id | Update user | 
-| GET | /users/:id | Get users |
-| GET | /users | Get user |
-| DELETE | /users/:id | Delete user |
-| POST | /vouchers/:id | Create voucher |
-| PUT | /vouchers/:id | Update voucher |
-| GET | /vouchers/:id | Get vouchers |
-| GET | /vouchers | Get voucher |
-| DELETE | /vouchers/:id | Delete voucher |
-| POST | /orders | Add order |
-| GET | /orders | Get orders |
-| GET | /orders/:id | Get order |
+| POST | /api/register | Register |
+| POST | /api/login | Login |
+| PUT | /api/users/:id | Update user | 
+| GET | /api/users/:id | Get users |
+| GET | /api/users | Get user |
+| DELETE | /api/users/:id | Delete user |
+| POST | /api/vouchers/:id | Create voucher |
+| PUT | /api/vouchers/:id | Update voucher |
+| GET | /api/vouchers/:id | Get vouchers |
+| GET | /api/vouchers | Get voucher |
+| DELETE | /api/vouchers/:id | Delete voucher |
+| POST | /api/orders | Add order |
+| GET | /api/orders | Get orders |
+| GET | /api/orders/:id | Get order |
