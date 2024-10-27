@@ -4,8 +4,8 @@
 
 Allow to register an user to the app.
 
-* Registration using an existent username is not allowed
-* Registration using an existent email is not allowed
+* Registration using an existent _username_ is not allowed
+* Registration using an existent _email_ is not allowed
 * With the registration an user receives automatically the `customer` role. It is possible to enable the `admin` role manually on the db to perform admin operations.
 
 Request params:
