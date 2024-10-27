@@ -110,3 +110,18 @@ If the request fails, it returns one of the following http status code:
 | --- | --- | 
 | 401 | If the user is unauthorized | 
 | 500 | For others errors |
+
+***
+### Get orders
+
+`POST /api/orders`
+
+Allow to retrieve all the orders of an user.
+
+* Callable only from logged user
+* User with _customer_ role can only retrieve only his orders
+* User with _admin_ role can use the filter ?idUser=<id> to retrieve all the orders by a specific user
+
+Request does not require input body.
+
+TODO
