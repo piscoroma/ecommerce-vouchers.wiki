@@ -7,6 +7,8 @@ Allow to register an user to the app.
 * Registration using an existent username is not allowed
 * Registration using an existent email is not allowed
 
+Request params:
+
 | param | type | mandatory |
 | --- | --- | --- |
 | username | string | yes |
@@ -15,25 +17,29 @@ Allow to register an user to the app.
 
 Example of input body:
 
-`{`
-    `"username": "customer",`
-    `"password": "qwe123",`
-    `"email": "test@456.it"`
-`}`
+```json
+{
+    "username": "customer",
+    "password": "qwe123",
+    "email": "test@456.it"
+}
+```
 
-It return one of the following status code:
+If the registration is successfully, it returns the http status code 200.
+Otherwise it returns one of the following http status code:
+
 | http code  | reason | 
 | --- | --- | 
-| 200 | If registration is successfully |
 | 400 | If validation of input data fails | 
-| 500 | If registration failes and for others errors |
+| 500 | If registration fails and for others errors |
 
 ***
 ### Login
 
 `POST /api/login`
 
-Allow to register an user to the app
+Allow to login into the app. 
+It returns a token to use to call the others APIs
 
 | param | type | mandatory |
 | --- | --- | --- | 
@@ -42,14 +48,32 @@ Allow to register an user to the app
 
 Example of input body:
 
-`{`
-    `"username": "customer",`
-    `"password": "qwe123"`
-`}`
+```json
+{
+    "username": "customer",
+    "password": "qwe123"
+}
+```
 
-It return one of the following status code:
+If the login is successfully, it returns the http status code 200 and the token in the response.
+
+Response params:
+
+| param  | type | mandatory |
+| --- | --- | --- | 
+| token | string | yes |
+
+For example:
+
+```json
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZFVzZXIiOjIsInJvbGUiOiJjdXN0b21lciIsImlhdCI6MTczMDA1OTIwOSwiZXhwIjoxNzMwMDYyODA5fQ.HzunXt3SNNTks1ZNYx35D5g6z_RQ8Kn9goZyLm9HK-k"
+}
+```
+
+If the login fails, it returns one of the following http status code:
+
 | http code  | reason | 
 | --- | --- | 
-| 200 | If login is successfully |
 | 400 | If validation of input data fails | 
 | 500 | If login fails and for others errors | 
