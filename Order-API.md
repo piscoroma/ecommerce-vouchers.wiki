@@ -51,7 +51,7 @@ If the order fails, it returns one of the following http status code:
 ***
 ### Get order
 
-`POST /api/orders/:id`
+`GET /api/orders/:id`
 
 Allow to retrieve an order.
 
@@ -114,7 +114,7 @@ If the request fails, it returns one of the following http status code:
 ***
 ### Get orders
 
-`POST /api/orders`
+`GET /api/orders`
 
 Allow to retrieve all the orders of an user.
 
