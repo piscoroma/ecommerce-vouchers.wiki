@@ -7,12 +7,13 @@ Allow to create a voucher.
 * Callable only from logged user with `admin` role
 * Prices can be added later through the update voucher api
 
-| param | type | mandatory |
-| --- | --- | --- |
-| name | string | yes |
-| description | string | no |
-| brandName | string | yes |
-| prices | array of number | yes |
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| name | string | yes | body |
+| description | string | no | body |
+| brandName | string | yes | body |
+| prices | array of number | yes | body |
+| Authorization | string | yes | header |
 
 Example of input body:
 
@@ -58,6 +59,10 @@ Allow to retrieve a voucher
 * Callable only from logged user
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 It returns the http status code 200 and the voucher in the response.
 
@@ -117,6 +122,10 @@ Optionally it is possible to use the filter ?brandName=<name> to retrieve all th
 * Callable only from logged user
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 TODO
 
