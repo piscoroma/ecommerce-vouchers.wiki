@@ -7,12 +7,13 @@ Allow to order of one or more vouchers.
 * Callable only from logged user
 * User shall have all personal data filled
 
-| param | type | mandatory |
-| --- | --- | --- |
-| voucherSelected | array | yes |
-| voucherSelected-> id | number | yes |
-| voucherSelected-> price | number | yes |
-| voucherSelected-> qty | number | yes |
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| voucherSelected | array | yes | body |
+| voucherSelected-> id | number | yes | body |
+| voucherSelected-> price | number | yes | body |
+| voucherSelected-> qty | number | yes | body |
+| Authorization | string | yes | header |
 
 Example of input body:
 
@@ -60,6 +61,10 @@ Allow to retrieve an order.
 * User with _admin_ role can retrieve any order
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 It returns the http status code 200 and the order in the response.
 
@@ -123,5 +128,9 @@ Allow to retrieve all the orders of an user.
 * User with _admin_ role can use the filter ?idUser=<id> to retrieve all the orders by a specific user
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 TODO
