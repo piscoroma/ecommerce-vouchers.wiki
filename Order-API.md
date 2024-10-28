@@ -61,7 +61,7 @@ Allow to retrieve an order.
 
 Request does not require input body.
 
-It returns the http status code 200 and the order id in the response.
+It returns the http status code 200 and the order in the response.
 
 Response params:
 
