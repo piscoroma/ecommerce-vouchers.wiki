@@ -131,7 +131,7 @@ Allow to update a voucher
 TODO
 
 ***
-### Delete vouchers
+### Delete voucher
 
 `DELETE /api/vouchers/:id
 
