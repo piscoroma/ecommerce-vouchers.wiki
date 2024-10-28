@@ -6,13 +6,14 @@ Allow to update user data.
 
 * Callable only from logged user
 
-| param | type | mandatory |
-| --- | --- | --- |
-| password | string | no |
-| name | string | no |
-| surname | string | no |
-| phone | string | no |
-| address | string | no |
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| password | string | no | body |
+| name | string | no | body |
+| surname | string | no | body |
+| phone | string | no | body |
+| address | string | no | body |
+| Authorization | string | yes | header |
 
 Example of input body:
 
@@ -45,6 +46,10 @@ Allow to retrieve an user
 * User with `admin` role can retrieve any user
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 It returns the http status code 200 and the user in the response.
 
@@ -93,6 +98,10 @@ Allow to retrieve all the users.
 * Callable only from logged user with the `admin` role
 
 Request does not require input body.
+
+| param | type | mandatory | where |
+| --- | --- | --- | --- |
+| Authorization | string | yes | header |
 
 TODO
 
